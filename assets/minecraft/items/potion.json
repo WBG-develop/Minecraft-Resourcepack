@@ -1,0 +1,60 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 1001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/melassa"
+        }
+      },
+      {
+        "threshold": 2001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/beer"
+        }
+      },
+      {
+        "threshold": 2002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/mead"
+        }
+      },
+      {
+        "threshold": 2003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/patros_lumen"
+        }
+      },
+      {
+        "threshold": 2004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/rom"
+        }
+      },
+      {
+        "threshold": 2005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wine"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    }
+  }
+}
